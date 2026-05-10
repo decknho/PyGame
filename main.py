@@ -221,6 +221,16 @@ while rodando:
 
             )
 
+        desenhar_texto(
+
+            "Controle sua nave com WASD ou setas",
+            fonte,
+            BRANCO,
+            LARGURA // 2,
+            550
+
+        )
+
         pygame.display.update()
 
         continue
